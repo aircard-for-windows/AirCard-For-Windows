@@ -1,0 +1,5 @@
+[project]
+name = "aircard-pass"
+version = "1.2.4"
+description = "Offline layout and dimension checker for AirCard .passthm presets"
+requires-python = ">=3.10"

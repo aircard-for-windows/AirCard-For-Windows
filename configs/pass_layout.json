@@ -1,0 +1,7 @@
+{
+  "themeName": "obsidian-leather",
+  "formatVersion": 1,
+  "canvas": { "width": 1032, "height": 648 },
+  "barcode": { "type": "PKBarcodeFormatQR", "safeMarginPx": 24 },
+  "syncMode": "usb-or-wifi"
+}
